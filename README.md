@@ -14,3 +14,7 @@
 ```bash
 python3 main.py
 ```
+
+## Репозиторій
+
+https://github.com/kaiukvalentyna1125-sketch/DevOps-Lab-1-
